@@ -18,7 +18,7 @@ const SITE = 'https://decoarguello.github.io';
  * GitHub Pages publica directamente desde la rama— y se copian al build para
  * conservar exactamente las mismas URLs cuando se publique con GitHub Actions.
  */
-const LEGACY_PAGES = ['babystorypolicy.html', 'stickeralbumcollector-policy.html'];
+const LEGACY_PAGES = ['babystorypolicy.html', 'stickeralbumcollector-policy.html', 'easypills-policy.html'];
 
 function legacyPages(): AstroIntegration {
   return {

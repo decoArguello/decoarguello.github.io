@@ -21,7 +21,7 @@ const walk = (dir) =>
 
 const files = walk(dist);
 const htmlFiles = files.filter((f) => f.endsWith('.html'));
-const legacyPages = ['babystorypolicy.html', 'stickeralbumcollector-policy.html'];
+const legacyPages = ['babystorypolicy.html', 'stickeralbumcollector-policy.html', 'easypills-policy.html'];
 const generatedPages = htmlFiles.filter((f) => !legacyPages.includes(relative(dist, f)));
 const read = (file) => readFileSync(file, 'utf8');
 const urlPath = (file) => '/' + relative(dist, file).split(sep).join('/').replace(/index\.html$/, '');

@@ -59,4 +59,4 @@ El workflow `.github/workflows/deploy.yml` valida, construye y publica el sitio 
 
 ## Páginas heredadas
 
-`babystorypolicy.html` y `stickeralbumcollector-policy.html` son políticas de privacidad de apps publicadas. Se mantienen en la raíz sin cambios y el build las copia a `dist/`, así que sus URLs no cambian.
+`babystorypolicy.html`, `stickeralbumcollector-policy.html` y `easypills-policy.html` son políticas de privacidad de apps. Para agregar otra, inclúyela también en `LEGACY_PAGES` (`astro.config.ts`) y en `tests/build.test.mjs`. Se mantienen en la raíz sin cambios y el build las copia a `dist/`, así que sus URLs no cambian.
